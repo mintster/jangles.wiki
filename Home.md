@@ -12,4 +12,5 @@ This page will serve as a Java Jangles changelog of updates and features. It wil
 * [Introducing Java Jangles, a Flavor Application](http://nixmash.com/java/introducing-java-jangles-a-flavor-application/)
 * [Configuring Apache Log4j and Commons Logging](http://nixmash.com/java/configuring-apache-log4j-and-commons-logging/)
 * [The Java Jangles Caching Wrapper](http://nixmash.com/java/the-java-jangles-caching-wrapper/)
-* [The Java Jangles Data Provider Model In Action](http://nixmash.com/mysql/the-java-jangles-data-provider-model-in-action/
+* [The Java Jangles Data Provider Model In Action](http://nixmash.com/mysql/the-java-jangles-data-provider-model-in-action/)
+
