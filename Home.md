@@ -1,4 +1,5 @@
-This page will serve as a Java Jangles changelog of updates and features. It will also list Java Jangles-specific posts published on my blog at <http://nixmash.com>.
+
+Jangles has been in use since 2013. Below are Jangles-specific posts published at <http://nixmash.com> early on.
 
 ### Jangles Updates, Newest Listed at Top
 
