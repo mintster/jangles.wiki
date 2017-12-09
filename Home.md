@@ -1,17 +1,2 @@
 
-Jangles has been in use since 2013. Below are Jangles-specific posts published at <http://nixmash.com> early on.
-
-### Jangles Updates, Newest Listed at Top
-
-* **Caching Wrapper** - JangleCache wrapper for apache.commons.JCS. _(10/28/13)_
-* **Logging** - Jangles configured for apache.commons.logging and apache.commons.log4j _(10/27/13)_
-* **JangleConfiguration Class** - Object used to hold application configuration properties, retrieved with calls like JangleConfiguration.Get().SomeProperty _(10/25/13)_
-* **Properties File** - Use of reading properties file _(10/24/13)_
-
-### Jangles Blog Posts at NixMash.com
-
-* [Introducing Java Jangles, a Flavor Application](http://nixmash.com/java/introducing-java-jangles-a-flavor-application/)
-* [Configuring Apache Log4j and Commons Logging](http://nixmash.com/java/configuring-apache-log4j-and-commons-logging/)
-* [The Java Jangles Caching Wrapper](http://nixmash.com/java/the-java-jangles-caching-wrapper/)
-* [The Java Jangles Data Provider Model In Action](http://nixmash.com/mysql/the-java-jangles-data-provider-model-in-action/)
-
+Jangles has been in use since 2013. It is a small library used as a starter Java application or as a common library in a Distributed Application.
